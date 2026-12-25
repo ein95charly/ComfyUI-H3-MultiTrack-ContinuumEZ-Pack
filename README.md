@@ -39,6 +39,12 @@ A clean, lightweight, production-ready **MiniMax H3** filmmaking workflow for **
    * Required Python packages + copies the workflow into `ComfyUI/user/default/workflows/`.
 4. Restart ComfyUI (`F5`) and open **`MultiTrack_ContinuumEZ_3LoRA_Spectrum_Community.json`**!
 5. Open **`Guide_MultiTrack_ContinuumEZ_4Langs.html`** (or read the workflow Note) for base model Hugging Face links — feel free to use any MiniMax H3 model/quantization you prefer!
+6. To update my future releases : Since you already installed v1.0 and have all the dependencies ready, updating to v1.1 takes just 5 seconds (don't grab only the `.json`, as the engine fixes + new pitch-black Studio UI live inside the `ComfyUI-H3-MultiTrack-ContinuumEZ` node folder):
+
+- **Option A (Manual — 5 sec):** Download the new v1.1 ZIP, overwrite `ComfyUI/custom_nodes/ComfyUI-H3-MultiTrack-ContinuumEZ` with the new folder, and load the updated `MultiTrack_ContinuumEZ_3LoRA_Spectrum_Community.json`.
+- **Option B (1-Click):** Or simply run `Install_Dependencies.bat` again — since your other dependencies are already installed, it will skip them and only update `ComfyUI-H3-MultiTrack-ContinuumEZ` + the workflow automatically.
+
+Then just restart ComfyUI and press `Ctrl + F5` in your browser to load the new black Timeline & Project Combine UI!
 
 ---
 
@@ -52,6 +58,13 @@ Un workflow **MiniMax H3** moderne, propre et léger pour **ComfyUI**, pensé po
 3. Ciblez simplement votre dossier **`ComfyUI/custom_nodes`** dans la fenêtre qui s'ouvre : tous les custom nodes requis, les dépendances Python et le workflow s'installent automatiquement.
 4. Redémarrez ComfyUI (`F5`) et ouvrez **`MultiTrack_ContinuumEZ_3LoRA_Spectrum_Community.json`**.
 5. Consultez la note intégrée au workflow ou ouvrez **`Guide_MultiTrack_ContinuumEZ_4Langs.html`** pour le guide complet illustré et les liens Hugging Face des modèles de base (vous êtes libre d'utiliser les modèles/quantifications MiniMax H3 de votre choix).
+6. Pour les prochaines versions : Comme vous avez déjà installé la v1.0 et que toutes les dépendances sont prêtes, la mise à jour vers la v1.1 ne prend que 5 secondes (ne récupérez pas uniquement le fichier .json, car les correctifs du moteur ainsi que la nouvelle interface Studio noir profond se trouvent dans le dossier du nœud ComfyUI-H3-MultiTrack-ContinuumEZ) :
+
+Option A (Manuelle — 5 s) : Téléchargez la nouvelle archive ZIP v1.1, remplacez le dossier ComfyUI/custom_nodes/ComfyUI-H3-MultiTrack-ContinuumEZ par le nouveau, puis chargez le workflow mis à jour MultiTrack_ContinuumEZ_3LoRA_Spectrum_Community.json.
+
+Option B (En 1 clic) : Ou relancez simplement Install_Dependencies.bat — comme vos autres dépendances sont déjà installées, il les ignorera et mettra uniquement à jour ComfyUI-H3-MultiTrack-ContinuumEZ et le workflow automatiquement.
+
+Ensuite, redémarrez simplement ComfyUI et appuyez sur Ctrl + F5 dans votre navigateur pour charger la nouvelle interface noire de la Timeline et de Project Combine !
 
 ---
 
