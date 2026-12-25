@@ -8,7 +8,7 @@
 
 * **📥 Direct Download (v1.0 Pack `.zip`)**: Go to the **[Releases](../../releases/latest)** section on the right and click **`H3_MultiTrack_ContinuumEZ_Community_Pack.zip`**.
 * **🛡️ VirusTotal Scan (0 Detections — 100% Clean & Open-Source)**:  
-  👉 **https://www.virustotal.com/gui/file/df88e07c2aa69075f0515269ff45b50d5f8813e696c93d440bc76ed460103f1a?nocache=1**  
+  👉 https://www.virustotal.com/gui/file/34f401b467dbce25c4f57020b6eea3c9c10c04220efd8fa87a194bb1a7636784?nocache=1 
   *(Both `Install_Dependencies.bat` and `install_dependencies.py` are plain-text scripts that you can inspect directly in any text editor or right here on GitHub.)*
 
   ☕ Support the Project (Optional Donation / Soutenir le partage) :
