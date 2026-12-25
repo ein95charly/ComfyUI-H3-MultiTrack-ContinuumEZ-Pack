@@ -13,7 +13,7 @@
 
   ☕ Support the Project (Optional Donation / Soutenir le partage) :
 If this workflow saves you time and you'd like to buy me a coffee / Si ce workflow vous aide et que vous souhaitez soutenir mon travail :
-👉 PayPal :  paypal.me/ein95charly ❤️
+👉 PayPal : https://www.paypal.com/paypalme/ein95charly ❤️
 
 ---
 
