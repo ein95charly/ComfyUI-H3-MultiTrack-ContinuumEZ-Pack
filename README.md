@@ -11,6 +11,10 @@
   👉 **https://www.virustotal.com/gui/file/df88e07c2aa69075f0515269ff45b50d5f8813e696c93d440bc76ed460103f1a?nocache=1**  
   *(Both `Install_Dependencies.bat` and `install_dependencies.py` are plain-text scripts that you can inspect directly in any text editor or right here on GitHub.)*
 
+  ☕ Support the Project (Optional Donation / Soutenir le partage) :
+If this workflow saves you time and you'd like to buy me a coffee / Si ce workflow vous aide et que vous souhaitez soutenir mon travail :
+👉 PayPal :  paypal.me/ein95charly ❤️
+
 ---
 
 ## 🇬🇧 English Overview
