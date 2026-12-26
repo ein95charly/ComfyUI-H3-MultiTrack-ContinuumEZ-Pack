@@ -4,16 +4,30 @@
 
 ---
 
-## 📦 Download, Video Demo & Security Scan / Téléchargement & Antivirus
+## 🎥 Full Video Tutorial & Demo (Click to Watch on YouTube)
+
+<div align="center">
+  <a href="https://www.youtube.com/watch?v=1TDoq3iW6z4" target="_blank">
+    <img src="https://img.youtube.com/vi/1TDoq3iW6z4/maxresdefault.jpg" alt="Create Full AI Music Videos & Films in ComfyUI | MiniMax H3 MultiTrack + H3 Director v2.0 Workflow" width="860" />
+  </a>
+  <br />
+  <a href="https://www.youtube.com/watch?v=1TDoq3iW6z4" target="_blank">
+    <img src="https://img.shields.io/badge/%E2%96%B6%EF%B8%8F_Watch_Full_12--Min_Tutorial_%26_1m45s_Demo_on_YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="Watch on YouTube" />
+  </a>
+</div>
+
+---
+
+## 📦 Download & Security Scan / Téléchargement & Antivirus
 
 * **📥 Direct Download (`.zip` Pack)**: Go to **[Releases](../../releases/latest)** on the right and download **`H3_MultiTrack_ContinuumEZ_Community_Pack.zip`**.
-* **🎥 Full Video Tutorial**: Annotated step-by-step walkthrough with studio voiceover (🇬🇧 EN / 🇫🇷 FR) showing setup, `@Tag` character sheets, `🔒` vocal music-video lip-sync, and a continuous `1m45s` (7-shot) zero-washout generation!
-* **🛡️ VirusTotal Scan (0 Detections — 100% Clean & Open-Source)**:  
+* **🎬 YouTube Video Guide**: **[Create Full AI Music Videos & Films in ComfyUI | MiniMax H3 MultiTrack + H3 Director v2.0](https://www.youtube.com/watch?v=1TDoq3iW6z4)** *(Complete step-by-step setup, `@Tag` character sheets, `🔒` vocal lip-sync, and continuous `1m45s` 7-shot zero-washout showcase!)*
+* **🛡️ VirusTotal Scan (0 Detections — 100% Clean & Open-Source):  
   👉 https://www.virustotal.com/gui/file/af44eb9719a1b4180c331991ba182d0ac2751f46dfcacaa5abb4934598d039bd?nocache=1 
   *(Both `Install_Dependencies.bat` and `install_dependencies.py` are plain-text scripts you can inspect directly in any text editor or right here on GitHub.)*
 * **☕ Support the Project (Optional Donation / Soutenir le partage)** :  
   If this workflow saves you hours of work and you'd like to buy me a coffee / Si ce workflow vous aide et que vous souhaitez soutenir mon travail :  
-  👉 **PayPal : https://www.paypal.com/paypalme/ein95charly ❤️
+  👉 PayPal : https://www.paypal.com/paypalme/ein95charly ❤️
 
 ---
 
