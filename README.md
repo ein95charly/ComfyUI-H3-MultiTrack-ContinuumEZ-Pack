@@ -99,3 +99,4 @@ Une suite complète, moderne et légère de réalisation vidéo et de **clips mu
 ### 🙏 Credits
 * Base Timeline Architecture: [ComfyUI-Easy-Media](https://github.com/yolain/ComfyUI-Easy-Media)
 * Utilities & VAE: [ComfyUI-KJNodes](https://github.com/kijai/ComfyUI-KJNodes) • [ComfyUI-H3-CrispVAE](https://github.com/dheeai/ComfyUI-H3-CrispVAE)
+* The test video was provided to me by a member of the Comfyui community who will release his clip on his networks. She doesn't belong to me.
