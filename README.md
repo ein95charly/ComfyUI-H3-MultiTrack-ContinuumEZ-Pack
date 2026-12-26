@@ -9,11 +9,11 @@
 * **📥 Direct Download (`.zip` Pack)**: Go to **[Releases](../../releases/latest)** on the right and download **`H3_MultiTrack_ContinuumEZ_Community_Pack.zip`**.
 * **🎥 Full Video Tutorial**: Annotated step-by-step walkthrough with studio voiceover (🇬🇧 EN / 🇫🇷 FR) showing setup, `@Tag` character sheets, `🔒` vocal music-video lip-sync, and a continuous `1m45s` (7-shot) zero-washout generation!
 * **🛡️ VirusTotal Scan (0 Detections — 100% Clean & Open-Source)**:  
-  👉 **[PASTE YOUR VIRUSTOTAL LINK HERE / COLLE TON LIEN VIRUSTOTAL ICI]**  
+  👉 https://www.virustotal.com/gui/file/af44eb9719a1b4180c331991ba182d0ac2751f46dfcacaa5abb4934598d039bd?nocache=1  
   *(Both `Install_Dependencies.bat` and `install_dependencies.py` are plain-text scripts you can inspect directly in any text editor or right here on GitHub.)*
 * **☕ Support the Project (Optional Donation / Soutenir le partage)** :  
   If this workflow saves you hours of work and you'd like to buy me a coffee / Si ce workflow vous aide et que vous souhaitez soutenir mon travail :  
-  👉 **PayPal : [PASTE YOUR PAYPAL.ME LINK HERE / COLLE TON LIEN PAYPAL ICI]** ❤️
+  👉 **PayPal : https://www.paypal.com/paypalme/ein95charly ❤️
 
 ---
 
