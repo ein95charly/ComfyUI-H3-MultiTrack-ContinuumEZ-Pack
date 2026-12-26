@@ -1,0 +1,2326 @@
+{
+  "id": "954f553c-df06-4b8d-9b34-1fd95edf5483",
+  "revision": 0,
+  "last_node_id": 54,
+  "last_link_id": 95,
+  "nodes": [
+    {
+      "id": 20,
+      "type": "KSamplerSelect",
+      "pos": [
+        3846.14306640625,
+        2096.0703125
+      ],
+      "size": [
+        210,
+        58
+      ],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "KSamplerSelect",
+        "cnr_id": "comfy-core",
+        "ver": "0.33.0",
+        "ue_properties": {
+          "widget_ue_connectable": {
+            "sampler_name": true
+          },
+          "input_ue_unconnectable": {},
+          "version": "7.8"
+        },
+        "widget_ue_connectable": {}
+      },
+      "inputs": [
+        {
+          "label": "sampler_name",
+          "localized_name": "sampler_name",
+          "name": "sampler_name",
+          "type": "COMBO",
+          "widget": {
+            "name": "sampler_name"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "label": "SAMPLER",
+          "localized_name": "ÉCHANTILLONNEUR",
+          "name": "SAMPLER",
+          "type": "SAMPLER",
+          "links": [
+            70
+          ]
+        }
+      ],
+      "widgets_values": [
+        "euler"
+      ],
+      "widgets_values_named": {
+        "sampler_name": "euler"
+      }
+    },
+    {
+      "id": 24,
+      "type": "KSamplerSelect",
+      "pos": [
+        4158.18603515625,
+        2090.13427734375
+      ],
+      "size": [
+        210,
+        58
+      ],
+      "flags": {},
+      "order": 1,
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "KSamplerSelect",
+        "cnr_id": "comfy-core",
+        "ver": "0.33.0",
+        "ue_properties": {
+          "widget_ue_connectable": {
+            "sampler_name": true
+          },
+          "input_ue_unconnectable": {},
+          "version": "7.8"
+        },
+        "widget_ue_connectable": {}
+      },
+      "inputs": [
+        {
+          "label": "sampler_name",
+          "localized_name": "sampler_name",
+          "name": "sampler_name",
+          "type": "COMBO",
+          "widget": {
+            "name": "sampler_name"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "label": "SAMPLER",
+          "localized_name": "ÉCHANTILLONNEUR",
+          "name": "SAMPLER",
+          "type": "SAMPLER",
+          "links": [
+            71
+          ]
+        }
+      ],
+      "widgets_values": [
+        "sa_solver"
+      ],
+      "widgets_values_named": {
+        "sampler_name": "sa_solver"
+      }
+    },
+    {
+      "id": 1,
+      "type": "VAELoader",
+      "pos": [
+        3439.4975563518706,
+        2025.4364159394013
+      ],
+      "size": [
+        284.4346923828125,
+        58
+      ],
+      "flags": {},
+      "order": 2,
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "VAELoader",
+        "cnr_id": "comfy-core",
+        "models": [
+          {
+            "name": "minimax_h3_audio_vae_fp32.safetensors",
+            "directory": "vae",
+            "url": "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/vae/minimax_h3_audio_vae_fp32.safetensors"
+          }
+        ],
+        "ver": "0.29.0",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "input_ue_unconnectable": {},
+          "version": "7.8"
+        },
+        "widget_ue_connectable": {}
+      },
+      "inputs": [
+        {
+          "label": "vae_name",
+          "localized_name": "nom_vae",
+          "name": "vae_name",
+          "type": "COMBO",
+          "widget": {
+            "name": "vae_name"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "label": "VAE",
+          "localized_name": "VAE",
+          "name": "VAE",
+          "type": "VAE",
+          "links": [
+            59
+          ]
+        }
+      ],
+      "widgets_values": [
+        "minimax_h3_audio_vae_fp32.safetensors"
+      ],
+      "widgets_values_named": {
+        "vae_name": "minimax_h3_audio_vae_fp32.safetensors"
+      },
+      "color": "#af3535",
+      "bgcolor": "rgba(24,24,27,.9)"
+    },
+    {
+      "id": 13,
+      "type": "ModelAttentionBackend",
+      "pos": [
+        3083.6858247711025,
+        1927.6594538460026
+      ],
+      "size": [
+        270,
+        58
+      ],
+      "flags": {},
+      "order": 3,
+      "mode": 4,
+      "properties": {
+        "Node name for S&R": "ModelAttentionBackend",
+        "cnr_id": "comfy-core",
+        "ver": "0.33.0",
+        "ue_properties": {
+          "widget_ue_connectable": {
+            "attention": true
+          },
+          "input_ue_unconnectable": {},
+          "version": "7.8"
+        },
+        "widget_ue_connectable": {}
+      },
+      "inputs": [
+        {
+          "label": "model",
+          "localized_name": "modèle",
+          "name": "model",
+          "type": "MODEL",
+          "link": null
+        },
+        {
+          "label": "attention",
+          "localized_name": "attention",
+          "name": "attention",
+          "type": "COMBO",
+          "widget": {
+            "name": "attention"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "label": "model",
+          "localized_name": "model",
+          "name": "model",
+          "type": "MODEL",
+          "links": []
+        }
+      ],
+      "widgets_values": [
+        "comfy kitchen attention"
+      ],
+      "widgets_values_named": {
+        "attention": "comfy kitchen attention"
+      }
+    },
+    {
+      "id": 32,
+      "type": "Note",
+      "pos": [
+        2530,
+        2040
+      ],
+      "size": [
+        500,
+        310
+      ],
+      "flags": {},
+      "order": 4,
+      "mode": 0,
+      "properties": {
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "input_ue_unconnectable": {},
+          "version": "7.8"
+        },
+        "widget_ue_connectable": {},
+        "h3ez_i18n_note": "guide_loras"
+      },
+      "inputs": [],
+      "outputs": [],
+      "widgets_values": [
+        "🎨 OPTIONAL COMMUNITY LoRAs (models/loras/)\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\nSelect any LoRA node & press Ctrl+B to enable (or swap with your own LoRAs):\n  • LoRA 1: H3-Licon-VBVR-I2V-V2 (0.75)\n    ↳ https://huggingface.co/LiconStudio/Minimax-H3-VBVR/tree/main\n  • LoRA 2: H3_speed_slider_1.1 (0.50)\n    ↳ https://huggingface.co/RunningHubAI/rh-h3-speed-slider-1.1-lora/tree/main\n  • LoRA 3: H3_COMBAT_V3 (0.75) — or any H3 action/style LoRA of your choice\n\n💎 Pure unapproximated H3 sampling + H3 Director zero-drift continuity."
+      ],
+      "widgets_values_named": {
+        "text": "🎨 OPTIONAL COMMUNITY LoRAs (models/loras/)\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\nSelect any LoRA node & press Ctrl+B to enable (or swap with your own LoRAs):\n  • LoRA 1: H3-Licon-VBVR-I2V-V2 (0.75)\n    ↳ https://huggingface.co/LiconStudio/Minimax-H3-VBVR/tree/main\n  • LoRA 2: H3_speed_slider_1.1 (0.50)\n    ↳ https://huggingface.co/RunningHubAI/rh-h3-speed-slider-1.1-lora/tree/main\n  • LoRA 3: H3_COMBAT_V3 (0.75) — or any H3 action/style LoRA of your choice\n\n💎 Pure unapproximated H3 sampling + H3 Director zero-drift continuity."
+      },
+      "color": "#163554",
+      "bgcolor": "#0d2136",
+      "title": "🎨 3 Optional Community LoRAs (Ctrl+B)"
+    },
+    {
+      "id": 33,
+      "type": "ManualSigmas",
+      "pos": [
+        3960.82666015625,
+        1901.8392333984375
+      ],
+      "size": [
+        442.3248046875,
+        60
+      ],
+      "flags": {},
+      "order": 5,
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "ManualSigmas",
+        "cnr_id": "comfy-core",
+        "ver": "0.34.2",
+        "ue_properties": {
+          "widget_ue_connectable": {
+            "sigmas": true
+          },
+          "input_ue_unconnectable": {},
+          "version": "7.8"
+        },
+        "widget_ue_connectable": {}
+      },
+      "inputs": [
+        {
+          "label": "sigmas",
+          "localized_name": "sigmas",
+          "name": "sigmas",
+          "type": "STRING",
+          "widget": {
+            "name": "sigmas"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "label": "SIGMAS",
+          "localized_name": "SIGMAS",
+          "name": "SIGMAS",
+          "type": "SIGMAS",
+          "links": [
+            69
+          ]
+        }
+      ],
+      "title": "Pass 2 sigmas (only used if sampling_mode = dual — ignore)",
+      "widgets_values": [
+        "0.50, 0.30, 0.14, 0.06, 0.0"
+      ],
+      "widgets_values_named": {
+        "sigmas": "0.50, 0.30, 0.14, 0.06, 0.0"
+      }
+    },
+    {
+      "id": 27,
+      "type": "MiniMaxH3MemoryEfficientSageAttentionPatch",
+      "pos": [
+        3079.172917521325,
+        2042.9415205991513
+      ],
+      "size": [
+        357.1148376464844,
+        26
+      ],
+      "flags": {},
+      "order": 11,
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "MiniMaxH3MemoryEfficientSageAttentionPatch",
+        "cnr_id": "comfyui-kjnodes",
+        "ver": "3f20054214fec9f9234fd3841ae6f1e4287948f6",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "input_ue_unconnectable": {},
+          "version": "7.8"
+        },
+        "widget_ue_connectable": {}
+      },
+      "inputs": [
+        {
+          "label": "model",
+          "localized_name": "model",
+          "name": "model",
+          "type": "MODEL",
+          "link": 87
+        }
+      ],
+      "outputs": [
+        {
+          "label": "model",
+          "localized_name": "model",
+          "name": "model",
+          "type": "MODEL",
+          "links": [
+            62
+          ]
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "type": "MiniMaxH3CrispVAELoader",
+      "pos": [
+        3434.9699684612456,
+        1923.0073387909638
+      ],
+      "size": [
+        335,
+        62
+      ],
+      "flags": {},
+      "order": 6,
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "MiniMaxH3CrispVAELoader",
+        "models": [
+          {
+            "name": "minimax_h3_crispvae_enc_int8_convrot.safetensors",
+            "url": "https://huggingface.co/indhic-ai/MiniMax-H3-CrispVAE/resolve/main/minimax_h3_crispvae_enc_int8_convrot.safetensors",
+            "directory": "vae"
+          }
+        ],
+        "ver": "0.29.0",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "input_ue_unconnectable": {},
+          "version": "7.8"
+        },
+        "widget_ue_connectable": {},
+        "aux_id": "dheeai/ComfyUI-H3-CrispVAE"
+      },
+      "inputs": [
+        {
+          "label": "vae_name",
+          "localized_name": "nom_vae",
+          "name": "vae_name",
+          "type": "COMBO",
+          "widget": {
+            "name": "vae_name"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "label": "VAE",
+          "localized_name": "VAE",
+          "name": "VAE",
+          "type": "VAE",
+          "links": [
+            21
+          ]
+        }
+      ],
+      "widgets_values": [
+        "minimax_h3_crispvae_enc_int8_convrot.safetensors"
+      ],
+      "widgets_values_named": {
+        "vae_name": "minimax_h3_crispvae_enc_int8_convrot.safetensors"
+      },
+      "color": "#0f5248",
+      "bgcolor": "#09342e",
+      "title": "Load H3 Video VAE (CrispVAE or Official H3 VAE)"
+    },
+    {
+      "id": 10,
+      "type": "CLIPLoader",
+      "pos": [
+        3436.612861497809,
+        1767.5506737519013
+      ],
+      "size": [
+        292.5837707519531,
+        106
+      ],
+      "flags": {},
+      "order": 7,
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "CLIPLoader",
+        "cnr_id": "comfy-core",
+        "models": [
+          {
+            "name": "qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors",
+            "directory": "text_encoders",
+            "url": "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/text_encoders/qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors"
+          }
+        ],
+        "ver": "0.29.0",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "input_ue_unconnectable": {},
+          "version": "7.8"
+        },
+        "widget_ue_connectable": {}
+      },
+      "inputs": [
+        {
+          "label": "clip_name",
+          "localized_name": "clip_name",
+          "name": "clip_name",
+          "type": "COMBO",
+          "widget": {
+            "name": "clip_name"
+          },
+          "link": null
+        },
+        {
+          "label": "type",
+          "localized_name": "type",
+          "name": "type",
+          "type": "COMBO",
+          "widget": {
+            "name": "type"
+          },
+          "link": null
+        },
+        {
+          "label": "device",
+          "localized_name": "appareil",
+          "name": "device",
+          "shape": 7,
+          "type": "COMBO",
+          "widget": {
+            "name": "device"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "label": "CLIP",
+          "localized_name": "CLIP",
+          "name": "CLIP",
+          "type": "CLIP",
+          "links": [
+            22
+          ]
+        }
+      ],
+      "widgets_values": [
+        "qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors",
+        "minimax",
+        "default"
+      ],
+      "widgets_values_named": {
+        "clip_name": "qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors",
+        "type": "minimax",
+        "device": "default"
+      },
+      "color": "#c09430",
+      "bgcolor": "rgba(24,24,27,.9)"
+    },
+    {
+      "id": 25,
+      "type": "h3ez saveVideo",
+      "pos": [
+        4895.691401818102,
+        3162.3347914851165
+      ],
+      "size": [
+        265.10561498196967,
+        337.48892284683984
+      ],
+      "flags": {},
+      "order": 23,
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "h3ez saveVideo",
+        "cnr_id": "comfyui-h3-multitrack-continuumez",
+        "ver": "e1893122c0e5a26d3544e99e4b35124d64901e66",
+        "ue_properties": {
+          "widget_ue_connectable": {
+            "filename_prefix": true,
+            "output_mode": true,
+            "input_mode": true
+          },
+          "input_ue_unconnectable": {},
+          "version": "7.8"
+        },
+        "widget_ue_connectable": {
+          "filename_prefix": true
+        }
+      },
+      "inputs": [
+        {
+          "localized_name": "fps",
+          "name": "input_mode.fps",
+          "type": "FLOAT",
+          "widget": {
+            "name": "input_mode.fps"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "images",
+          "name": "input_mode.images",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": null
+        },
+        {
+          "label": "audio",
+          "localized_name": "audio",
+          "name": "input_mode.audio",
+          "shape": 7,
+          "type": "AUDIO",
+          "link": null
+        },
+        {
+          "label": "input_mode",
+          "localized_name": "input_mode",
+          "name": "input_mode",
+          "type": "COMFY_DYNAMICCOMBO_V3",
+          "widget": {
+            "name": "input_mode"
+          },
+          "link": null
+        },
+        {
+          "label": "output_mode",
+          "localized_name": "output_mode",
+          "name": "output_mode",
+          "type": "COMFY_DYNAMICCOMBO_V3",
+          "widget": {
+            "name": "output_mode"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "save_metadata",
+          "name": "output_mode.save_metadata",
+          "type": "BOOLEAN",
+          "widget": {
+            "name": "output_mode.save_metadata"
+          },
+          "link": null
+        },
+        {
+          "label": "filename_prefix",
+          "localized_name": "filename_prefix",
+          "name": "filename_prefix",
+          "type": "STRING",
+          "widget": {
+            "name": "filename_prefix"
+          },
+          "link": 40
+        },
+        {
+          "label": "video",
+          "name": "input_mode.video",
+          "type": "VIDEO",
+          "link": 73
+        }
+      ],
+      "outputs": [
+        {
+          "label": "VIDEO",
+          "localized_name": "Vidéo",
+          "name": "VIDEO",
+          "type": "VIDEO",
+          "links": []
+        },
+        {
+          "label": "file_path",
+          "localized_name": "file_path",
+          "name": "file_path",
+          "type": "STRING",
+          "links": []
+        }
+      ],
+      "widgets_values": [
+        "video",
+        "save",
+        "save",
+        true,
+        "H3_Director_Film"
+      ],
+      "widgets_values_named": {
+        "input_mode": "video",
+        "input_mode.fps": "save",
+        "output_mode": "save",
+        "output_mode.save_metadata": true,
+        "filename_prefix": "H3_Director_Film"
+      },
+      "title": "Save Final Film",
+      "color": "#123d38",
+      "bgcolor": "#0b2623"
+    },
+    {
+      "id": 16,
+      "type": "h3ez modelLoaderPack",
+      "pos": [
+        3578.7715523051775,
+        2187.896609231818
+      ],
+      "size": [
+        189.3975788740886,
+        99.05452516855394
+      ],
+      "flags": {},
+      "order": 20,
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "h3ez modelLoaderPack",
+        "cnr_id": "comfyui-h3-multitrack-continuumez",
+        "ver": "e1893122c0e5a26d3544e99e4b35124d64901e66",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "input_ue_unconnectable": {},
+          "version": "7.8"
+        },
+        "widget_ue_connectable": {}
+      },
+      "inputs": [
+        {
+          "label": "model",
+          "localized_name": "model",
+          "name": "model",
+          "type": "MODEL",
+          "link": 50
+        },
+        {
+          "label": "clip",
+          "localized_name": "clip",
+          "name": "clip",
+          "type": "CLIP",
+          "link": 22
+        },
+        {
+          "label": "vae",
+          "localized_name": "vae",
+          "name": "vae",
+          "type": "VAE",
+          "link": 21
+        },
+        {
+          "label": "audio_vae",
+          "localized_name": "audio_vae",
+          "name": "audio_vae",
+          "shape": 7,
+          "type": "VAE",
+          "link": 59
+        }
+      ],
+      "outputs": [
+        {
+          "label": "model_loader",
+          "localized_name": "model_loader",
+          "name": "model_loader",
+          "type": "H3EZ_MODEL_LOADER",
+          "links": [
+            18
+          ]
+        }
+      ],
+      "title": "Model Loader Pack",
+      "color": "#1e3a5f",
+      "bgcolor": "#102038"
+    },
+    {
+      "id": 11,
+      "type": "UNETLoader",
+      "pos": [
+        3073.117105480685,
+        1766.918992665186
+      ],
+      "size": [
+        352.45076895418924,
+        90.00904336823669
+      ],
+      "flags": {
+        "collapsed": false
+      },
+      "order": 8,
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "UNETLoader",
+        "cnr_id": "comfy-core",
+        "ver": "0.34.2",
+        "ue_properties": {
+          "widget_ue_connectable": {
+            "weight_dtype": true,
+            "unet_name": true
+          },
+          "input_ue_unconnectable": {},
+          "version": "7.8"
+        },
+        "widget_ue_connectable": {},
+        "models": [
+          {
+            "name": "Minimax-h3_Singularity_ref2va_v3_pruned_int8.safetensors",
+            "directory": "diffusion_models",
+            "url": "https://huggingface.co/DataifyResearch/Minimax-h3_Singularity_V3/resolve/main/Minimax-h3_Singularity_ref2va_v3_pruned_int8.safetensors"
+          }
+        ]
+      },
+      "inputs": [
+        {
+          "label": "unet_name",
+          "localized_name": "nom_unet",
+          "name": "unet_name",
+          "type": "COMBO",
+          "widget": {
+            "name": "unet_name"
+          },
+          "link": null
+        },
+        {
+          "label": "weight_dtype",
+          "localized_name": "dtype_poids",
+          "name": "weight_dtype",
+          "type": "COMBO",
+          "widget": {
+            "name": "weight_dtype"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "label": "MODEL",
+          "localized_name": "MODÈLE",
+          "name": "MODEL",
+          "type": "MODEL",
+          "links": [
+            87
+          ]
+        }
+      ],
+      "widgets_values": [
+        "Minimax-h3_Singularity_ref2va_v3_pruned_int8.safetensors",
+        "default"
+      ],
+      "widgets_values_named": {
+        "unet_name": "Minimax-h3_Singularity_ref2va_v3_pruned_int8.safetensors",
+        "weight_dtype": "default"
+      },
+      "title": "Load MiniMax-H3 Model (Any H3 / Singularity / FastH3)"
+    },
+    {
+      "id": 21,
+      "type": "ModelPreviewOverrideKJ",
+      "pos": [
+        4483.2822265625,
+        1707.0355224609375
+      ],
+      "size": [
+        498.4097595214844,
+        592.3204956054688
+      ],
+      "flags": {},
+      "order": 17,
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "ModelPreviewOverrideKJ",
+        "cnr_id": "comfyui-kjnodes",
+        "ver": "3f20054214fec9f9234fd3841ae6f1e4287948f6",
+        "ue_properties": {
+          "widget_ue_connectable": {
+            "preview_frames": true,
+            "suppress_default_preview": true,
+            "jpeg_quality": true,
+            "tiny_vae": true,
+            "preview_fps": true,
+            "max_resolution": true
+          },
+          "input_ue_unconnectable": {},
+          "version": "7.8"
+        },
+        "widget_ue_connectable": {},
+        "kjPovPanelH": 104
+      },
+      "inputs": [
+        {
+          "label": "model",
+          "localized_name": "model",
+          "name": "model",
+          "type": "MODEL",
+          "link": 75
+        },
+        {
+          "label": "max_resolution",
+          "localized_name": "max_resolution",
+          "name": "max_resolution",
+          "type": "INT",
+          "widget": {
+            "name": "max_resolution"
+          },
+          "link": null
+        },
+        {
+          "label": "jpeg_quality",
+          "localized_name": "jpeg_quality",
+          "name": "jpeg_quality",
+          "type": "INT",
+          "widget": {
+            "name": "jpeg_quality"
+          },
+          "link": null
+        },
+        {
+          "label": "suppress_default_preview",
+          "localized_name": "suppress_default_preview",
+          "name": "suppress_default_preview",
+          "type": "BOOLEAN",
+          "widget": {
+            "name": "suppress_default_preview"
+          },
+          "link": null
+        },
+        {
+          "label": "preview_frames",
+          "localized_name": "preview_frames",
+          "name": "preview_frames",
+          "type": "INT",
+          "widget": {
+            "name": "preview_frames"
+          },
+          "link": null
+        },
+        {
+          "label": "preview_fps",
+          "localized_name": "preview_fps",
+          "name": "preview_fps",
+          "type": "INT",
+          "widget": {
+            "name": "preview_fps"
+          },
+          "link": null
+        },
+        {
+          "label": "vae",
+          "localized_name": "vae",
+          "name": "vae",
+          "shape": 7,
+          "type": "VAE",
+          "link": null
+        },
+        {
+          "label": "tiny_vae",
+          "localized_name": "tiny_vae",
+          "name": "tiny_vae",
+          "shape": 7,
+          "type": "COMBO",
+          "widget": {
+            "name": "tiny_vae"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "label": "MODEL",
+          "localized_name": "MODÈLE",
+          "name": "MODEL",
+          "type": "MODEL",
+          "links": [
+            50,
+            72
+          ]
+        }
+      ],
+      "widgets_values": [
+        1024,
+        80,
+        true,
+        48,
+        24,
+        "taeh3.safetensors",
+        ""
+      ],
+      "widgets_values_named": {
+        "max_resolution": 1024,
+        "jpeg_quality": 80,
+        "suppress_default_preview": true,
+        "preview_frames": 48,
+        "preview_fps": 24,
+        "tiny_vae": "taeh3.safetensors",
+        "preview": ""
+      }
+    },
+    {
+      "id": 34,
+      "type": "Note",
+      "pos": [
+        2330,
+        2401
+      ],
+      "size": [
+        700,
+        990
+      ],
+      "flags": {},
+      "order": 9,
+      "mode": 0,
+      "properties": {
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "input_ue_unconnectable": {},
+          "version": "7.8"
+        },
+        "widget_ue_connectable": {},
+        "h3ez_i18n_note": "guide_left"
+      },
+      "inputs": [],
+      "outputs": [],
+      "widgets_values": [
+        "🎬 H3 MULTITRACK STUDIO • H3 DIRECTOR (EN | FR | 中文 | ES)\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n🌐 Switch language live via [🌐 EN | FR | 中文 | ES] in the MultiTrack bar!\n📄 Full visual manual: open Guide_MultiTrack_ContinuumEZ_4Langs.html\n\n1️⃣ REQUIRED CUSTOM NODES (ComfyUI/custom_nodes/)\n  ⚡ 1-Click Auto-Install: Run Install_Dependencies.bat (or install_dependencies.py)\n     and simply select your ComfyUI/custom_nodes folder — it installs everything!\n  • ComfyUI-H3-MultiTrack-ContinuumEZ (included folder — copy to custom_nodes/)\n    ↳ Includes H3 Director continuity (39f Drift-Control AV + 22f Anchor) & Sol-Attn H3\n  • ComfyUI-KJNodes     : https://github.com/kijai/ComfyUI-KJNodes\n  • ComfyUI-H3-CrispVAE : https://github.com/dheeai/ComfyUI-H3-CrispVAE\n  💡 Tip: ComfyUI Manager -> 'Install Missing Custom Nodes', then restart ComfyUI.\n\n2️⃣ BASE MODELS & DOWNLOAD LINKS (ComfyUI/models/)\n  ℹ️ Provided as a ready-to-use base — feel free to use ANY MiniMax H3 model,\n     quantization (INT8 / FP8 / NVFP4 / BF16), or LoRA suited to your GPU!\n  • diffusion_models/ : Minimax-h3_Singularity_ref2va_v3_pruned_int8.safetensors\n    ↳ https://huggingface.co/DataifyResearch/Minimax-h3_Singularity_V3/tree/main\n    ↳ Official H3 (BF16/FP8/INT8): https://huggingface.co/Comfy-Org/MiniMax-H3/tree/main/diffusion_models\n  • text_encoders/    : qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors (or int8_convrot / bf16)\n    ↳ https://huggingface.co/Comfy-Org/MiniMax-H3/tree/main/text_encoders\n  • vae/              : minimax_h3_crispvae_enc_int8_convrot (or enc_bf16) + minimax_h3_audio_vae_fp32\n    ↳ CrispVAE : https://huggingface.co/indhic-ai/MiniMax-H3-CrispVAE/tree/main\n    ↳ AudioVAE : https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/vae/minimax_h3_audio_vae_fp32.safetensors\n  • vae_approx/       : taeh3.safetensors (live preview)\n    ↳ https://huggingface.co/Kijai/MiniMax-H3-TAE/resolve/main/vae_approx/taeh3.safetensors\n  • latent_upscale_models/ : minimax_h3_latent_upscaler_3d_conv_v1_bf16.safetensors (Dual/SelfLift HD)\n    ↳ https://huggingface.co/LBH-123-AI/Minimax_h3_latent_Upscaler/resolve/main/minimax_h3_latent_upscaler_3d_conv_v1/minimax_h3_latent_upscaler_3d_conv_v1_bf16.safetensors\n    ↳ Or official H3: https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/latent_upscale_models/minimax_h3_latent_upscaler_3d_v1_bf16.safetensors\n  • loras/ (Turbo 8-step) : minimax_h3_ref2v_turbo_8step_v1.0_768p_comfyui_bf16.safetensors\n    ↳ https://huggingface.co/lightx2v/Minimax-h3-Turbo/resolve/main/minimax_h3_ref2v_turbo_8step_v1.0_768p_comfyui_bf16.safetensors\n\n3️⃣ HOW TO USE IN 3 STEPS\n  1. Add characters/sets in '📖 Bible' (@Hero) & write prompts per shot on Task 0 (<= 15s per shot).\n  2. Shot 1 = 'Shot (Cut)'. Shot 2+ = 'H3 Director (39f)' or 'Context (22f)' (zero washout even past 60s+!).\n  3. Set steps (8–10) on the green Scheduler -> Queue Prompt, '▶ Shot #N' (multi-queueable!), or '📋 1→N' (queues all shots 1-by-1; each finished shot integrates live into Video Combine & Save Final Film with full crash-safe disk persistence!)."
+      ],
+      "widgets_values_named": {
+        "text": "🎬 H3 MULTITRACK STUDIO • H3 DIRECTOR (EN | FR | 中文 | ES)\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n🌐 Switch language live via [🌐 EN | FR | 中文 | ES] in the MultiTrack bar!\n📄 Full visual manual: open Guide_MultiTrack_ContinuumEZ_4Langs.html\n\n1️⃣ REQUIRED CUSTOM NODES (ComfyUI/custom_nodes/)\n  ⚡ 1-Click Auto-Install: Run Install_Dependencies.bat (or install_dependencies.py)\n     and simply select your ComfyUI/custom_nodes folder — it installs everything!\n  • ComfyUI-H3-MultiTrack-ContinuumEZ (included folder — copy to custom_nodes/)\n    ↳ Includes H3 Director continuity (39f Drift-Control AV + 22f Anchor) & Sol-Attn H3\n  • ComfyUI-KJNodes     : https://github.com/kijai/ComfyUI-KJNodes\n  • ComfyUI-H3-CrispVAE : https://github.com/dheeai/ComfyUI-H3-CrispVAE\n  💡 Tip: ComfyUI Manager -> 'Install Missing Custom Nodes', then restart ComfyUI.\n\n2️⃣ BASE MODELS & DOWNLOAD LINKS (ComfyUI/models/)\n  ℹ️ Provided as a ready-to-use base — feel free to use ANY MiniMax H3 model,\n     quantization (INT8 / FP8 / NVFP4 / BF16), or LoRA suited to your GPU!\n  • diffusion_models/ : Minimax-h3_Singularity_ref2va_v3_pruned_int8.safetensors\n    ↳ https://huggingface.co/DataifyResearch/Minimax-h3_Singularity_V3/tree/main\n    ↳ Official H3 (BF16/FP8/INT8): https://huggingface.co/Comfy-Org/MiniMax-H3/tree/main/diffusion_models\n  • text_encoders/    : qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors (or int8_convrot / bf16)\n    ↳ https://huggingface.co/Comfy-Org/MiniMax-H3/tree/main/text_encoders\n  • vae/              : minimax_h3_crispvae_enc_int8_convrot (or enc_bf16) + minimax_h3_audio_vae_fp32\n    ↳ CrispVAE : https://huggingface.co/indhic-ai/MiniMax-H3-CrispVAE/tree/main\n    ↳ AudioVAE : https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/vae/minimax_h3_audio_vae_fp32.safetensors\n  • vae_approx/       : taeh3.safetensors (live preview)\n    ↳ https://huggingface.co/Kijai/MiniMax-H3-TAE/resolve/main/vae_approx/taeh3.safetensors\n  • latent_upscale_models/ : minimax_h3_latent_upscaler_3d_conv_v1_bf16.safetensors (Dual/SelfLift HD)\n    ↳ https://huggingface.co/LBH-123-AI/Minimax_h3_latent_Upscaler/resolve/main/minimax_h3_latent_upscaler_3d_conv_v1/minimax_h3_latent_upscaler_3d_conv_v1_bf16.safetensors\n    ↳ Or official H3: https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/latent_upscale_models/minimax_h3_latent_upscaler_3d_v1_bf16.safetensors\n  • loras/ (Turbo 8-step) : minimax_h3_ref2v_turbo_8step_v1.0_768p_comfyui_bf16.safetensors\n    ↳ https://huggingface.co/lightx2v/Minimax-h3-Turbo/resolve/main/minimax_h3_ref2v_turbo_8step_v1.0_768p_comfyui_bf16.safetensors\n\n3️⃣ HOW TO USE IN 3 STEPS\n  1. Add characters/sets in '📖 Bible' (@Hero) & write prompts per shot on Task 0 (<= 15s per shot).\n  2. Shot 1 = 'Shot (Cut)'. Shot 2+ = 'H3 Director (39f)' or 'Context (22f)' (zero washout even past 60s+!).\n  3. Set steps (8–10) on the green Scheduler node -> Queue Prompt (or '▶ Shot #N' per shot)."
+      },
+      "color": "#163554",
+      "bgcolor": "#0d2136",
+      "title": "📦 Install & Quick Tutorial • MultiTrack + H3 Director"
+    },
+    {
+      "id": 17,
+      "type": "h3ez multitrackProjectVideoCombine",
+      "pos": [
+        5192.674341365688,
+        2417.852294921875
+      ],
+      "size": [
+        851.901123046875,
+        795.3773803710938
+      ],
+      "flags": {},
+      "order": 22,
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "h3ez multitrackProjectVideoCombine",
+        "cnr_id": "comfyui-h3-multitrack-continuumez",
+        "ver": "5739638c646a66a93d60c51714593b2b96a2a3b6",
+        "ue_properties": {
+          "widget_ue_connectable": {
+            "project_data": true
+          },
+          "input_ue_unconnectable": {},
+          "version": "7.8"
+        },
+        "widget_ue_connectable": {}
+      },
+      "inputs": [
+        {
+          "label": "project_name",
+          "localized_name": "project_name",
+          "name": "project_name",
+          "type": "STRING",
+          "link": 19
+        },
+        {
+          "label": "project_data",
+          "localized_name": "project_data",
+          "name": "project_data",
+          "type": "H3EZ_PROJECT_DATA",
+          "widget": {
+            "name": "project_data"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "label": "VIDEO",
+          "localized_name": "Vidéo",
+          "name": "VIDEO",
+          "type": "VIDEO",
+          "links": [
+            73
+          ]
+        },
+        {
+          "label": "FILENAME_PREFIX",
+          "localized_name": "FILENAME_PREFIX",
+          "name": "FILENAME_PREFIX",
+          "type": "STRING",
+          "links": [
+            40
+          ]
+        }
+      ],
+      "widgets_values": [
+        "{\"project_name\": \"Community_Film\", \"width\": 1344, \"height\": 768, \"frame_rate\": 24, \"clips\": [], \"auto_combine\": true}"
+      ],
+      "widgets_values_named": {
+        "project_data": "{\"project_name\": \"Community_Film\", \"width\": 1344, \"height\": 768, \"frame_rate\": 24, \"clips\": [], \"auto_combine\": true}"
+      },
+      "title": "Project Video Combine • H3 Director",
+      "color": "#14161c",
+      "bgcolor": "#090a0e"
+    },
+    {
+      "id": 15,
+      "type": "h3ez multitrackProject",
+      "pos": [
+        4897.874849336133,
+        2567.1939413333585
+      ],
+      "size": [
+        265.10561498196967,
+        526
+      ],
+      "flags": {},
+      "order": 21,
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "h3ez multitrackProject",
+        "cnr_id": "comfyui-h3-multitrack-continuumez",
+        "ver": "5739638c646a66a93d60c51714593b2b96a2a3b6",
+        "ue_properties": {
+          "widget_ue_connectable": {
+            "segment_count": true,
+            "project_save": true,
+            "segment_start_number": true,
+            "1st_pass_only": true,
+            "seed": true,
+            "sampling_plan": true,
+            "disable_2nd_noise": true,
+            "upscale_model": true,
+            "project_name": true,
+            "sampling_mode": true,
+            "upscale_by": true
+          },
+          "input_ue_unconnectable": {},
+          "version": "7.8"
+        },
+        "widget_ue_connectable": {},
+        "models": [
+          {
+            "name": "minimax_h3_latent_upscaler_3d_conv_v1_bf16.safetensors",
+            "directory": "latent_upscale_models",
+            "url": "https://huggingface.co/LBH-123-AI/Minimax_h3_latent_Upscaler/resolve/main/minimax_h3_latent_upscaler_3d_conv_v1/minimax_h3_latent_upscaler_3d_conv_v1_bf16.safetensors"
+          }
+        ]
+      },
+      "inputs": [
+        {
+          "label": "tracks_info",
+          "localized_name": "tracks_info",
+          "name": "tracks_info",
+          "type": "H3EZ_TRACKS_INFO",
+          "link": 89
+        },
+        {
+          "label": "model_loader",
+          "localized_name": "model_loader",
+          "name": "model_loader",
+          "type": "H3EZ_MODEL_LOADER",
+          "link": 18
+        },
+        {
+          "label": "project_name",
+          "localized_name": "project_name",
+          "name": "project_name",
+          "type": "STRING",
+          "widget": {
+            "name": "project_name"
+          },
+          "link": null
+        },
+        {
+          "label": "project_save",
+          "localized_name": "project_save",
+          "name": "project_save",
+          "type": "COMBO",
+          "widget": {
+            "name": "project_save"
+          },
+          "link": null
+        },
+        {
+          "label": "segment_start_number",
+          "localized_name": "segment_start_number",
+          "name": "segment_start_number",
+          "type": "INT",
+          "widget": {
+            "name": "segment_start_number"
+          },
+          "link": null
+        },
+        {
+          "label": "segment_count",
+          "localized_name": "segment_count",
+          "name": "segment_count",
+          "type": "INT",
+          "widget": {
+            "name": "segment_count"
+          },
+          "link": null
+        },
+        {
+          "label": "seed",
+          "localized_name": "seed",
+          "name": "seed",
+          "type": "INT",
+          "widget": {
+            "name": "seed"
+          },
+          "link": null
+        },
+        {
+          "label": "sampling_plan",
+          "localized_name": "sampling_plan",
+          "name": "sampling_plan",
+          "type": "COMBO",
+          "widget": {
+            "name": "sampling_plan"
+          },
+          "link": null
+        },
+        {
+          "label": "sampling_mode",
+          "localized_name": "sampling_mode",
+          "name": "sampling_mode",
+          "type": "COMFY_DYNAMICCOMBO_V3",
+          "widget": {
+            "name": "sampling_mode"
+          },
+          "link": null
+        },
+        {
+          "label": "1st_pass_only",
+          "localized_name": "1st_pass_only",
+          "name": "1st_pass_only",
+          "type": "BOOLEAN",
+          "widget": {
+            "name": "1st_pass_only"
+          },
+          "link": null
+        },
+        {
+          "label": "disable_2nd_noise",
+          "localized_name": "disable_2nd_noise",
+          "name": "disable_2nd_noise",
+          "type": "BOOLEAN",
+          "widget": {
+            "name": "disable_2nd_noise"
+          },
+          "link": null
+        },
+        {
+          "label": "upscale_by",
+          "localized_name": "upscale_by",
+          "name": "upscale_by",
+          "type": "FLOAT",
+          "widget": {
+            "name": "upscale_by"
+          },
+          "link": null
+        },
+        {
+          "label": "upscale_model",
+          "localized_name": "upscale_model",
+          "name": "upscale_model",
+          "type": "COMBO",
+          "widget": {
+            "name": "upscale_model"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "enabled_tiling",
+          "name": "enabled_tiling",
+          "type": "COMFY_DYNAMICCOMBO_V3",
+          "widget": {
+            "name": "enabled_tiling"
+          },
+          "link": null
+        },
+        {
+          "label": "model_loader_2nd",
+          "localized_name": "model_loader_2nd",
+          "name": "model_loader_2nd",
+          "shape": 7,
+          "type": "H3EZ_MODEL_LOADER",
+          "link": null
+        },
+        {
+          "label": "sampler",
+          "localized_name": "sampler",
+          "name": "sampler",
+          "shape": 7,
+          "type": "SAMPLER",
+          "link": 70
+        },
+        {
+          "label": "sampler_2nd",
+          "localized_name": "sampler_2nd",
+          "name": "sampler_2nd",
+          "shape": 7,
+          "type": "SAMPLER",
+          "link": 71
+        },
+        {
+          "label": "sigmas",
+          "localized_name": "sigmas",
+          "name": "sigmas",
+          "shape": 7,
+          "type": "SIGMAS",
+          "link": 68
+        },
+        {
+          "label": "sigmas_2nd",
+          "localized_name": "sigmas_2nd",
+          "name": "sigmas_2nd",
+          "shape": 7,
+          "type": "SIGMAS",
+          "link": 69
+        },
+        {
+          "localized_name": "sol_attention",
+          "name": "sol_attention",
+          "shape": 7,
+          "type": "COMBO",
+          "widget": {
+            "name": "sol_attention"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "cinema_audio",
+          "name": "cinema_audio",
+          "shape": 7,
+          "type": "COMBO",
+          "widget": {
+            "name": "cinema_audio"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "label": "PROJECT_NAME",
+          "localized_name": "PROJECT_NAME",
+          "name": "PROJECT_NAME",
+          "type": "STRING",
+          "links": [
+            19
+          ]
+        },
+        {
+          "label": "LOCKED_AUDIO",
+          "localized_name": "LOCKED_AUDIO",
+          "name": "LOCKED_AUDIO",
+          "type": "AUDIO",
+          "links": []
+        }
+      ],
+      "widgets_values": [
+        "Community_Film",
+        "override",
+        1,
+        -1,
+        42,
+        "randomize",
+        "custom",
+        "single",
+        false,
+        false,
+        1.2,
+        "minimax_h3_latent_upscaler_3d_conv_v1_bf16.safetensors",
+        "false",
+        "auto",
+        "cinema_master",
+        ""
+      ],
+      "widgets_values_named": {
+        "project_name": "Community_Film",
+        "project_save": "override",
+        "segment_start_number": 1,
+        "segment_count": -1,
+        "seed": 42,
+        "control_after_generate": "randomize",
+        "sampling_plan": "custom",
+        "sampling_mode": "single",
+        "1st_pass_only": false,
+        "disable_2nd_noise": false,
+        "upscale_by": 1.2,
+        "upscale_model": "minimax_h3_latent_upscaler_3d_conv_v1_bf16.safetensors",
+        "enabled_tiling": "false",
+        "sol_attention": "auto",
+        "cinema_audio": "cinema_master"
+      },
+      "title": "MultiTrack Project • H3 Director",
+      "color": "#1b365d",
+      "bgcolor": "#0f1e36"
+    },
+    {
+      "id": 6,
+      "type": "LoraLoaderModelOnly",
+      "pos": [
+        2676.9073746666318,
+        1725.7957596232682
+      ],
+      "size": [
+        366.1754455566406,
+        92.38874053955078
+      ],
+      "flags": {},
+      "order": 12,
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "LoraLoaderModelOnly",
+        "cnr_id": "comfy-core",
+        "ver": "0.32.0",
+        "ue_properties": {
+          "widget_ue_connectable": {
+            "lora_name": true,
+            "strength_model": true
+          },
+          "input_ue_unconnectable": {},
+          "version": "7.8"
+        },
+        "widget_ue_connectable": {},
+        "models": [
+          {
+            "name": "minimax_h3_ref2v_turbo_8step_v1.0_768p_comfyui_bf16.safetensors",
+            "directory": "loras",
+            "url": "https://huggingface.co/lightx2v/Minimax-h3-Turbo/resolve/main/minimax_h3_ref2v_turbo_8step_v1.0_768p_comfyui_bf16.safetensors"
+          }
+        ]
+      },
+      "inputs": [
+        {
+          "label": "model",
+          "localized_name": "model",
+          "name": "model",
+          "type": "MODEL",
+          "link": 62
+        },
+        {
+          "label": "lora_name",
+          "localized_name": "lora_name",
+          "name": "lora_name",
+          "type": "COMBO",
+          "widget": {
+            "name": "lora_name"
+          },
+          "link": null
+        },
+        {
+          "label": "strength_model",
+          "localized_name": "strength_model",
+          "name": "strength_model",
+          "type": "FLOAT",
+          "widget": {
+            "name": "strength_model"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "label": "MODEL",
+          "localized_name": "MODÈLE",
+          "name": "MODEL",
+          "type": "MODEL",
+          "links": [
+            93
+          ]
+        }
+      ],
+      "widgets_values": [
+        "minimax_h3_ref2v_turbo_8step_v1.0_768p_comfyui_bf16.safetensors",
+        1
+      ],
+      "widgets_values_named": {
+        "lora_name": "minimax_h3_ref2v_turbo_8step_v1.0_768p_comfyui_bf16.safetensors",
+        "strength_model": 1
+      },
+      "title": "Turbo 8-Step LoRA (Auto-Skipped if UNET is Pre-Distilled)"
+    },
+    {
+      "id": 22,
+      "type": "BasicScheduler",
+      "pos": [
+        3851.982127124069,
+        2187.3439941406277
+      ],
+      "size": [
+        318.6900390625,
+        106
+      ],
+      "flags": {},
+      "order": 19,
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "BasicScheduler",
+        "cnr_id": "comfy-core",
+        "ver": "0.34.2",
+        "ue_properties": {
+          "widget_ue_connectable": {
+            "scheduler": true,
+            "denoise": true,
+            "steps": true
+          },
+          "input_ue_unconnectable": {},
+          "version": "7.8"
+        },
+        "widget_ue_connectable": {}
+      },
+      "inputs": [
+        {
+          "label": "model",
+          "localized_name": "modèle",
+          "name": "model",
+          "type": "MODEL",
+          "link": 72
+        },
+        {
+          "label": "scheduler",
+          "localized_name": "planificateur",
+          "name": "scheduler",
+          "type": "COMBO",
+          "widget": {
+            "name": "scheduler"
+          },
+          "link": null
+        },
+        {
+          "label": "steps",
+          "localized_name": "étapes",
+          "name": "steps",
+          "type": "INT",
+          "widget": {
+            "name": "steps"
+          },
+          "link": null
+        },
+        {
+          "label": "denoise",
+          "localized_name": "débruitage",
+          "name": "denoise",
+          "type": "FLOAT",
+          "widget": {
+            "name": "denoise"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "label": "SIGMAS",
+          "localized_name": "SIGMAS",
+          "name": "SIGMAS",
+          "type": "SIGMAS",
+          "links": [
+            68
+          ]
+        }
+      ],
+      "title": "★ Steps — Set Here (Beta Scheduler)",
+      "widgets_values": [
+        "beta",
+        10,
+        1
+      ],
+      "widgets_values_named": {
+        "scheduler": "beta",
+        "steps": 10,
+        "denoise": 1
+      },
+      "color": "#0f5248",
+      "bgcolor": "#09342e"
+    },
+    {
+      "id": 36,
+      "type": "EasyCache",
+      "pos": [
+        3972.117772063275,
+        1706.9901298930436
+      ],
+      "size": [
+        270,
+        130
+      ],
+      "flags": {},
+      "order": 16,
+      "mode": 4,
+      "properties": {
+        "Node name for S&R": "EasyCache",
+        "ue_properties": {
+          "widget_ue_connectable": {
+            "reuse_threshold": true,
+            "start_percent": true,
+            "end_percent": true,
+            "verbose": true
+          },
+          "version": "7.8",
+          "input_ue_unconnectable": {}
+        }
+      },
+      "inputs": [
+        {
+          "localized_name": "modèle",
+          "name": "model",
+          "type": "MODEL",
+          "link": 92
+        },
+        {
+          "localized_name": "seuil_de_réutilisation",
+          "name": "reuse_threshold",
+          "type": "FLOAT",
+          "widget": {
+            "name": "reuse_threshold"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "pourcentage_de_départ",
+          "name": "start_percent",
+          "type": "FLOAT",
+          "widget": {
+            "name": "start_percent"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "pourcentage_de_fin",
+          "name": "end_percent",
+          "type": "FLOAT",
+          "widget": {
+            "name": "end_percent"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "verbeux",
+          "name": "verbose",
+          "type": "BOOLEAN",
+          "widget": {
+            "name": "verbose"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "localized_name": "MODÈLE",
+          "name": "MODEL",
+          "type": "MODEL",
+          "links": [
+            75
+          ]
+        }
+      ],
+      "widgets_values": [
+        0.25,
+        0.2,
+        0.95,
+        false
+      ],
+      "widgets_values_named": {
+        "reuse_threshold": 0.25,
+        "start_percent": 0.2,
+        "end_percent": 0.95,
+        "verbose": false
+      }
+    },
+    {
+      "id": 29,
+      "type": "h3ez multiTrackEditor",
+      "pos": [
+        3083.6858247711025,
+        2412.8655061713225
+      ],
+      "size": [
+        1784.4951475174444,
+        1089.2305420033363
+      ],
+      "flags": {},
+      "order": 10,
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "h3ez multiTrackEditor",
+        "cnr_id": "comfyui-h3-multitrack-continuumez",
+        "ver": "1254e0e0afa9afee268027b9540fdc91c888ebc5",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "input_ue_unconnectable": {},
+          "version": "7.8"
+        },
+        "widget_ue_connectable": {}
+      },
+      "inputs": [
+        {
+          "localized_name": "resize_method",
+          "name": "resolution.resize_method",
+          "type": "COMBO",
+          "widget": {
+            "name": "resolution.resize_method"
+          },
+          "link": null
+        },
+        {
+          "label": "resolution",
+          "localized_name": "resolution",
+          "name": "resolution",
+          "type": "COMFY_DYNAMICCOMBO_V3",
+          "widget": {
+            "name": "resolution"
+          },
+          "link": null
+        },
+        {
+          "label": "format",
+          "localized_name": "format",
+          "name": "format",
+          "type": "COMBO",
+          "widget": {
+            "name": "format"
+          },
+          "link": null
+        },
+        {
+          "label": "track_data",
+          "localized_name": "track_data",
+          "name": "track_data",
+          "type": "H3EZ_TRACK_DATA",
+          "widget": {
+            "name": "track_data"
+          },
+          "link": null
+        },
+        {
+          "label": "prompt_override",
+          "localized_name": "prompt_override",
+          "name": "prompt_override",
+          "shape": 7,
+          "type": "*",
+          "link": null
+        },
+        {
+          "label": "image",
+          "localized_name": "image",
+          "name": "image",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": null
+        },
+        {
+          "label": "audio",
+          "localized_name": "audio",
+          "name": "audio",
+          "shape": 7,
+          "type": "AUDIO",
+          "link": null
+        },
+        {
+          "label": "video",
+          "localized_name": "video",
+          "name": "video",
+          "shape": 7,
+          "type": "VIDEO",
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "label": "TRACKS_INFO",
+          "localized_name": "TRACKS_INFO",
+          "name": "TRACKS_INFO",
+          "type": "H3EZ_TRACKS_INFO",
+          "links": [
+            89
+          ]
+        },
+        {
+          "label": "IMAGES",
+          "localized_name": "IMAGES",
+          "name": "IMAGES",
+          "shape": 6,
+          "type": "IMAGE",
+          "links": []
+        },
+        {
+          "label": "AUDIO",
+          "localized_name": "AUDIO",
+          "name": "AUDIO",
+          "shape": 6,
+          "type": "AUDIO",
+          "links": []
+        },
+        {
+          "label": "VIDEO",
+          "localized_name": "Vidéo",
+          "name": "VIDEO",
+          "shape": 6,
+          "type": "VIDEO",
+          "links": []
+        }
+      ],
+      "widgets_values": [
+        "1344 x 768 (16:9)",
+        "stretch",
+        "MiniMax",
+        "{\"muted\": false, \"volume_db\": 0, \"task_markers\": [], \"task_overview\": false, \"film_bible\": [], \"tracks\": [{\"id\": \"track-task-0\", \"name\": \"Task 0\", \"type\": \"task\", \"task_mode\": \"ref\", \"color\": \"var(--multitrack-task-bg)\", \"muted\": false, \"solo\": false, \"volume_db\": 0, \"locked\": false, \"segments\": [{\"id\": \"shot-seg-1\", \"start_frame\": 0, \"end_frame\": 192, \"color\": \"var(--multitrack-task-bg)\", \"content\": {\"media_type\": \"none\", \"task_mode\": \"ref\", \"continuity_mode\": \"shot\", \"ref_image_size\": \"match\", \"color_match\": \"auto\", \"images\": [], \"user_prompt\": \"Cinematic wide tracking shot at golden hour. Add reference images to this shot or in '📖 Bible' and cite them with @Name (or <Picture 1>) to lock character and environment identity.\"}}, {\"id\": \"shot-seg-2\", \"start_frame\": 192, \"end_frame\": 384, \"color\": \"var(--multitrack-task-bg)\", \"content\": {\"media_type\": \"none\", \"task_mode\": \"ref\", \"continuity_mode\": \"context_drift\", \"ref_image_size\": \"match\", \"color_match\": \"auto\", \"images\": [], \"user_prompt\": \"Seamless H3 Director (39f Drift-Control AV) continuation: the camera pushes in smoothly as the action continues naturally from the preceding shot with preserved color, lighting, motion, and ambience.\"}}]}, {\"id\": \"track-video-0\", \"name\": \"Video 0\", \"type\": \"video\", \"color\": \"var(--primary)\", \"muted\": false, \"solo\": false, \"volume_db\": 0, \"locked\": false, \"audio_locked\": false, \"segments\": []}, {\"id\": \"track-audio-0\", \"name\": \"Audio 0\", \"type\": \"audio\", \"color\": \"var(--highlight)\", \"muted\": false, \"solo\": false, \"volume_db\": 0, \"locked\": false, \"audio_locked\": false, \"segments\": []}], \"total_length\": 384, \"frame_rate\": 24}"
+      ],
+      "widgets_values_named": {
+        "resolution": "1344 x 768 (16:9)",
+        "resolution.resize_method": "stretch",
+        "format": "MiniMax",
+        "track_data": "{\"muted\": false, \"volume_db\": 0, \"task_markers\": [], \"task_overview\": false, \"film_bible\": [], \"tracks\": [{\"id\": \"track-task-0\", \"name\": \"Task 0\", \"type\": \"task\", \"task_mode\": \"ref\", \"color\": \"var(--multitrack-task-bg)\", \"muted\": false, \"solo\": false, \"volume_db\": 0, \"locked\": false, \"segments\": [{\"id\": \"shot-seg-1\", \"start_frame\": 0, \"end_frame\": 192, \"color\": \"var(--multitrack-task-bg)\", \"content\": {\"media_type\": \"none\", \"task_mode\": \"ref\", \"continuity_mode\": \"shot\", \"ref_image_size\": \"match\", \"color_match\": \"auto\", \"images\": [], \"user_prompt\": \"Cinematic wide tracking shot at golden hour. Add reference images to this shot or in '📖 Bible' and cite them with @Name (or <Picture 1>) to lock character and environment identity.\"}}, {\"id\": \"shot-seg-2\", \"start_frame\": 192, \"end_frame\": 384, \"color\": \"var(--multitrack-task-bg)\", \"content\": {\"media_type\": \"none\", \"task_mode\": \"ref\", \"continuity_mode\": \"context_drift\", \"ref_image_size\": \"match\", \"color_match\": \"auto\", \"images\": [], \"user_prompt\": \"Seamless H3 Director (39f Drift-Control AV) continuation: the camera pushes in smoothly as the action continues naturally from the preceding shot with preserved color, lighting, motion, and ambience.\"}}]}, {\"id\": \"track-video-0\", \"name\": \"Video 0\", \"type\": \"video\", \"color\": \"var(--primary)\", \"muted\": false, \"solo\": false, \"volume_db\": 0, \"locked\": false, \"audio_locked\": false, \"segments\": []}, {\"id\": \"track-audio-0\", \"name\": \"Audio 0\", \"type\": \"audio\", \"color\": \"var(--highlight)\", \"muted\": false, \"solo\": false, \"volume_db\": 0, \"locked\": false, \"audio_locked\": false, \"segments\": []}], \"total_length\": 384, \"frame_rate\": 24}"
+      },
+      "title": "MultiTrack Studio • H3 Director (EN / FR / 中文 / ES)",
+      "color": "#14161c",
+      "bgcolor": "#090a0e"
+    },
+    {
+      "id": 52,
+      "type": "LoraLoaderModelOnly",
+      "pos": [
+        2677,
+        1291
+      ],
+      "size": [
+        366.1754455566406,
+        92.38874053955078
+      ],
+      "flags": {},
+      "order": 13,
+      "mode": 4,
+      "properties": {
+        "Node name for S&R": "LoraLoaderModelOnly",
+        "cnr_id": "comfy-core",
+        "ver": "0.32.0",
+        "ue_properties": {
+          "widget_ue_connectable": {
+            "lora_name": true,
+            "strength_model": true
+          },
+          "input_ue_unconnectable": {},
+          "version": "7.8"
+        },
+        "widget_ue_connectable": {}
+      },
+      "inputs": [
+        {
+          "label": "model",
+          "localized_name": "model",
+          "name": "model",
+          "type": "MODEL",
+          "link": 93
+        },
+        {
+          "label": "lora_name",
+          "localized_name": "lora_name",
+          "name": "lora_name",
+          "type": "COMBO",
+          "widget": {
+            "name": "lora_name"
+          },
+          "link": null
+        },
+        {
+          "label": "strength_model",
+          "localized_name": "strength_model",
+          "name": "strength_model",
+          "type": "FLOAT",
+          "widget": {
+            "name": "strength_model"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "label": "MODEL",
+          "localized_name": "MODÈLE",
+          "name": "MODEL",
+          "type": "MODEL",
+          "links": [
+            94
+          ]
+        }
+      ],
+      "title": "LoRA 1 • H3 Licon VBVR (Bypass: Ctrl+B)",
+      "widgets_values": [
+        "H3-Licon-VBVR-I2V-V2.safetensors",
+        0.75
+      ],
+      "widgets_values_named": {
+        "lora_name": "H3-Licon-VBVR-I2V-V2.safetensors",
+        "strength_model": 0.75
+      },
+      "color": "#1e293b",
+      "bgcolor": "#0f172a"
+    },
+    {
+      "id": 53,
+      "type": "LoraLoaderModelOnly",
+      "pos": [
+        2677,
+        1436
+      ],
+      "size": [
+        366.1754455566406,
+        92.38874053955078
+      ],
+      "flags": {},
+      "order": 14,
+      "mode": 4,
+      "properties": {
+        "Node name for S&R": "LoraLoaderModelOnly",
+        "cnr_id": "comfy-core",
+        "ver": "0.32.0",
+        "ue_properties": {
+          "widget_ue_connectable": {
+            "lora_name": true,
+            "strength_model": true
+          },
+          "input_ue_unconnectable": {},
+          "version": "7.8"
+        },
+        "widget_ue_connectable": {}
+      },
+      "inputs": [
+        {
+          "label": "model",
+          "localized_name": "model",
+          "name": "model",
+          "type": "MODEL",
+          "link": 94
+        },
+        {
+          "label": "lora_name",
+          "localized_name": "lora_name",
+          "name": "lora_name",
+          "type": "COMBO",
+          "widget": {
+            "name": "lora_name"
+          },
+          "link": null
+        },
+        {
+          "label": "strength_model",
+          "localized_name": "strength_model",
+          "name": "strength_model",
+          "type": "FLOAT",
+          "widget": {
+            "name": "strength_model"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "label": "MODEL",
+          "localized_name": "MODÈLE",
+          "name": "MODEL",
+          "type": "MODEL",
+          "links": [
+            95
+          ]
+        }
+      ],
+      "title": "LoRA 2 • H3 Speed Slider (Bypass: Ctrl+B)",
+      "widgets_values": [
+        "H3_speed_slider_1.1.safetensors",
+        0.5
+      ],
+      "widgets_values_named": {
+        "lora_name": "H3_speed_slider_1.1.safetensors",
+        "strength_model": 0.5
+      },
+      "color": "#1e293b",
+      "bgcolor": "#0f172a"
+    },
+    {
+      "id": 54,
+      "type": "LoraLoaderModelOnly",
+      "pos": [
+        2677,
+        1581
+      ],
+      "size": [
+        366.1754455566406,
+        92.38874053955078
+      ],
+      "flags": {},
+      "order": 15,
+      "mode": 4,
+      "properties": {
+        "Node name for S&R": "LoraLoaderModelOnly",
+        "cnr_id": "comfy-core",
+        "ver": "0.32.0",
+        "ue_properties": {
+          "widget_ue_connectable": {
+            "lora_name": true,
+            "strength_model": true
+          },
+          "input_ue_unconnectable": {},
+          "version": "7.8"
+        },
+        "widget_ue_connectable": {}
+      },
+      "inputs": [
+        {
+          "label": "model",
+          "localized_name": "model",
+          "name": "model",
+          "type": "MODEL",
+          "link": 95
+        },
+        {
+          "label": "lora_name",
+          "localized_name": "lora_name",
+          "name": "lora_name",
+          "type": "COMBO",
+          "widget": {
+            "name": "lora_name"
+          },
+          "link": null
+        },
+        {
+          "label": "strength_model",
+          "localized_name": "strength_model",
+          "name": "strength_model",
+          "type": "FLOAT",
+          "widget": {
+            "name": "strength_model"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "label": "MODEL",
+          "localized_name": "MODÈLE",
+          "name": "MODEL",
+          "type": "MODEL",
+          "links": [
+            92
+          ]
+        }
+      ],
+      "title": "LoRA 3 • H3 Combat V3 (Bypass: Ctrl+B)",
+      "widgets_values": [
+        "H3_COMBAT_V3.safetensors",
+        0.75
+      ],
+      "widgets_values_named": {
+        "lora_name": "H3_COMBAT_V3.safetensors",
+        "strength_model": 0.75
+      },
+      "color": "#1e293b",
+      "bgcolor": "#0f172a"
+    }
+  ],
+  "links": [
+    [
+      19,
+      15,
+      0,
+      17,
+      0,
+      "STRING"
+    ],
+    [
+      21,
+      2,
+      0,
+      16,
+      2,
+      "VAE"
+    ],
+    [
+      22,
+      10,
+      0,
+      16,
+      1,
+      "CLIP"
+    ],
+    [
+      50,
+      21,
+      0,
+      16,
+      0,
+      "MODEL"
+    ],
+    [
+      59,
+      1,
+      0,
+      16,
+      3,
+      "VAE"
+    ],
+    [
+      62,
+      27,
+      0,
+      6,
+      0,
+      "MODEL"
+    ],
+    [
+      72,
+      21,
+      0,
+      22,
+      0,
+      "MODEL"
+    ],
+    [
+      75,
+      36,
+      0,
+      21,
+      0,
+      "MODEL"
+    ],
+    [
+      87,
+      11,
+      0,
+      27,
+      0,
+      "MODEL"
+    ],
+    [
+      92,
+      54,
+      0,
+      36,
+      0,
+      "MODEL"
+    ],
+    [
+      93,
+      6,
+      0,
+      52,
+      0,
+      "MODEL"
+    ],
+    [
+      94,
+      52,
+      0,
+      53,
+      0,
+      "MODEL"
+    ],
+    [
+      95,
+      53,
+      0,
+      54,
+      0,
+      "MODEL"
+    ],
+    [
+      40,
+      17,
+      1,
+      25,
+      6,
+      "STRING"
+    ],
+    [
+      73,
+      17,
+      0,
+      25,
+      7,
+      "VIDEO"
+    ],
+    [
+      89,
+      29,
+      0,
+      15,
+      0,
+      "H3EZ_TRACKS_INFO"
+    ],
+    [
+      18,
+      16,
+      0,
+      15,
+      1,
+      "H3EZ_MODEL_LOADER"
+    ],
+    [
+      70,
+      20,
+      0,
+      15,
+      15,
+      "SAMPLER"
+    ],
+    [
+      71,
+      24,
+      0,
+      15,
+      16,
+      "SAMPLER"
+    ],
+    [
+      68,
+      22,
+      0,
+      15,
+      17,
+      "SIGMAS"
+    ],
+    [
+      69,
+      33,
+      0,
+      15,
+      18,
+      "SIGMAS"
+    ]
+  ],
+  "groups": [
+    {
+      "id": 1,
+      "title": "1 • Load MiniMax H3 / Text Encoder / CrispVAE & Audio VAE",
+      "bounding": [
+        3077.9157692424956,
+        1683.1272118378388,
+        713.8042602539062,
+        622.4448852539062
+      ],
+      "color": "#1e40af",
+      "flags": {}
+    },
+    {
+      "id": 2,
+      "title": "2 • Pass 1 Sampling — Set Steps on the Scheduler Node",
+      "bounding": [
+        3826.552978515625,
+        1633.705078125,
+        602.00390625,
+        351.24041748046875
+      ],
+      "color": "#0e7490",
+      "flags": {}
+    },
+    {
+      "id": 3,
+      "title": "3 • Optional Pass 2 Sampling (Used Only in Dual Mode)",
+      "bounding": [
+        3828.7548828125,
+        2024.559326171875,
+        602.11572265625,
+        280.5751647949219
+      ],
+      "color": "#155e75",
+      "flags": {}
+    },
+    {
+      "id": 4,
+      "title": "4 • H3 MultiTrack Studio • H3 Director Continuity (EN / FR / 中文 / ES)",
+      "bounding": [
+        3072.19775390625,
+        2319.3560180664062,
+        3170.7396778955817,
+        1234.1789331636878
+      ],
+      "color": "#1d4ed8",
+      "flags": {}
+    },
+    {
+      "id": 5,
+      "title": "5 • Live Sampling Preview",
+      "bounding": [
+        4463.2822265625,
+        1629.0355224609375,
+        538.4097290039062,
+        690.3204956054688
+      ],
+      "color": "#0f766e",
+      "flags": {}
+    }
+  ],
+  "config": {},
+  "extra": {
+    "VHS_KeepIntermediate": true,
+    "links_added_by_ue": [],
+    "anomalous_hashes": {
+      "10_qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors": {
+        "size": 15687142551,
+        "hash": ""
+      },
+      "6_minimax_h3_ref2v_turbo_4step_v0.1_comfyui_bf16.safetensors": {
+        "size": 1956193000,
+        "hash": ""
+      },
+      "21_taeh3.safetensors": {
+        "size": 9791388,
+        "hash": ""
+      },
+      "2_minimax_h3_video_vae_int8_convrot.safetensors": {
+        "size": 3171670912,
+        "hash": ""
+      },
+      "1_minimax_h3_audio_vae_fp32.safetensors": {
+        "size": 605254808,
+        "hash": ""
+      },
+      "11_Minimax-h3_Singularity_ref2va_v1.3_int8.safetensors": {
+        "size": 34004507622,
+        "hash": ""
+      }
+    },
+    "ue_links": [],
+    "VHS_MetadataImage": true,
+    "0246.VERSION": [
+      0,
+      0,
+      4
+    ],
+    "VHS_latentpreviewrate": 0,
+    "frontendVersion": "1.61.21",
+    "VHS_latentpreview": false,
+    "ds": {
+      "scale": 0.49500000000012767,
+      "offset": [
+        -2845.7642479203178,
+        -1928.872613269225
+      ]
+    },
+    "workflow_name": "MultiTrack_ContinuumEZ_3LoRA_Community",
+    "workflow_description": {
+      "en": "🎬 H3 MULTITRACK STUDIO • H3 DIRECTOR (EN | FR | 中文 | ES)\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n🌐 Switch language live via [🌐 EN | FR | 中文 | ES] in the MultiTrack bar!\n📄 Full visual manual: open Guide_MultiTrack_ContinuumEZ_4Langs.html\n\n1️⃣ REQUIRED CUSTOM NODES (ComfyUI/custom_nodes/)\n  ⚡ 1-Click Auto-Install: Run Install_Dependencies.bat (or install_dependencies.py)\n     and simply select your ComfyUI/custom_nodes folder — it installs everything!\n  • ComfyUI-H3-MultiTrack-ContinuumEZ (included folder — copy to custom_nodes/)\n    ↳ Includes H3 Director continuity (39f Drift-Control AV + 22f Anchor) & Sol-Attn H3\n  • ComfyUI-KJNodes     : https://github.com/kijai/ComfyUI-KJNodes\n  • ComfyUI-H3-CrispVAE : https://github.com/dheeai/ComfyUI-H3-CrispVAE\n  💡 Tip: ComfyUI Manager -> 'Install Missing Custom Nodes', then restart ComfyUI.\n\n2️⃣ BASE MODELS & DOWNLOAD LINKS (ComfyUI/models/)\n  ℹ️ Provided as a ready-to-use base — feel free to use ANY MiniMax H3 model,\n     quantization (INT8 / FP8 / NVFP4 / BF16), or LoRA suited to your GPU!\n  • diffusion_models/ : Minimax-h3_Singularity_ref2va_v3_pruned_int8.safetensors\n    ↳ https://huggingface.co/DataifyResearch/Minimax-h3_Singularity_V3/tree/main\n    ↳ Official H3 (BF16/FP8/INT8): https://huggingface.co/Comfy-Org/MiniMax-H3/tree/main/diffusion_models\n  • text_encoders/    : qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors (or int8_convrot / bf16)\n    ↳ https://huggingface.co/Comfy-Org/MiniMax-H3/tree/main/text_encoders\n  • vae/              : minimax_h3_crispvae_enc_int8_convrot (or enc_bf16) + minimax_h3_audio_vae_fp32\n    ↳ CrispVAE : https://huggingface.co/indhic-ai/MiniMax-H3-CrispVAE/tree/main\n    ↳ AudioVAE : https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/vae/minimax_h3_audio_vae_fp32.safetensors\n  • vae_approx/       : taeh3.safetensors (live preview)\n    ↳ https://huggingface.co/Kijai/MiniMax-H3-TAE/resolve/main/vae_approx/taeh3.safetensors\n  • latent_upscale_models/ : minimax_h3_latent_upscaler_3d_conv_v1_bf16.safetensors (Dual/SelfLift HD)\n    ↳ https://huggingface.co/LBH-123-AI/Minimax_h3_latent_Upscaler/resolve/main/minimax_h3_latent_upscaler_3d_conv_v1/minimax_h3_latent_upscaler_3d_conv_v1_bf16.safetensors\n    ↳ Or official H3: https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/latent_upscale_models/minimax_h3_latent_upscaler_3d_v1_bf16.safetensors\n  • loras/ (Turbo 8-step) : minimax_h3_ref2v_turbo_8step_v1.0_768p_comfyui_bf16.safetensors\n    ↳ https://huggingface.co/lightx2v/Minimax-h3-Turbo/resolve/main/minimax_h3_ref2v_turbo_8step_v1.0_768p_comfyui_bf16.safetensors\n\n3️⃣ HOW TO USE IN 3 STEPS\n  1. Add characters/sets in '📖 Bible' (@Hero) & write prompts per shot on Task 0 (<= 15s per shot).\n  2. Shot 1 = 'Shot (Cut)'. Shot 2+ = 'H3 Director (39f)' or 'Context (22f)' (zero washout even past 60s+!).\n  3. Set steps (8–10) on the green Scheduler -> Queue Prompt, '▶ Shot #N' (multi-queueable!), or '📋 1→N' (queues all shots 1-by-1; each finished shot integrates live into Video Combine & Save Final Film with full crash-safe disk persistence!).\n\n🎨 OPTIONAL COMMUNITY LoRAs (models/loras/)\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\nSelect any LoRA node & press Ctrl+B to enable (or swap with your own LoRAs):\n  • LoRA 1: H3-Licon-VBVR-I2V-V2 (0.75)\n    ↳ https://huggingface.co/LiconStudio/Minimax-H3-VBVR/tree/main\n  • LoRA 2: H3_speed_slider_1.1 (0.50)\n    ↳ https://huggingface.co/RunningHubAI/rh-h3-speed-slider-1.1-lora/tree/main\n  • LoRA 3: H3_COMBAT_V3 (0.75) — or any H3 action/style LoRA of your choice\n\n💎 Pure unapproximated H3 sampling + H3 Director zero-drift continuity.",
+      "fr": "🎬 H3 MULTITRACK STUDIO • H3 DIRECTOR (EN | FR | 中文 | ES)\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n🌐 Changez la langue en direct via [🌐 EN | FR | 中文 | ES] dans la barre MultiTrack !\n📄 Guide complet illustré : ouvrez Guide_MultiTrack_ContinuumEZ_4Langs.html\n\n1️⃣ CUSTOM NODES REQUIS (ComfyUI/custom_nodes/)\n  ⚡ Installation 1-clic : lancez Install_Dependencies.bat (ou install_dependencies.py),\n     ciblez votre dossier ComfyUI/custom_nodes et tout s'installe automatiquement !\n  • ComfyUI-H3-MultiTrack-ContinuumEZ (dossier fourni — à copier dans custom_nodes/)\n    ↳ Intègre H3 Director (Drift-Control AV 39f zéro délavage + Ancre 22f) & Sol-Attn H3\n  • ComfyUI-KJNodes     : https://github.com/kijai/ComfyUI-KJNodes\n  • ComfyUI-H3-CrispVAE : https://github.com/dheeai/ComfyUI-H3-CrispVAE\n  💡 Astuce : ComfyUI Manager -> 'Install Missing Custom Nodes', puis redémarrez ComfyUI.\n\n2️⃣ MODÈLES DE BASE & LIENS (ComfyUI/models/)\n  ℹ️ Ces modèles servent de base prête à l'emploi : chacun est libre d'utiliser\n     le modèle MiniMax H3, la précision (INT8 / FP8 / NVFP4 / BF16) ou les LoRAs de son choix !\n  • diffusion_models/ : Minimax-h3_Singularity_ref2va_v3_pruned_int8.safetensors\n    ↳ https://huggingface.co/DataifyResearch/Minimax-h3_Singularity_V3/tree/main\n    ↳ Ou H3 officiel (BF16/FP8/INT8) : https://huggingface.co/Comfy-Org/MiniMax-H3/tree/main/diffusion_models\n  • text_encoders/    : qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors (ou int8_convrot / bf16)\n    ↳ https://huggingface.co/Comfy-Org/MiniMax-H3/tree/main/text_encoders\n  • vae/              : minimax_h3_crispvae_enc_int8_convrot (ou enc_bf16) + minimax_h3_audio_vae_fp32\n    ↳ CrispVAE : https://huggingface.co/indhic-ai/MiniMax-H3-CrispVAE/tree/main\n    ↳ AudioVAE : https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/vae/minimax_h3_audio_vae_fp32.safetensors\n  • vae_approx/       : taeh3.safetensors (aperçu live)\n    ↳ https://huggingface.co/Kijai/MiniMax-H3-TAE/resolve/main/vae_approx/taeh3.safetensors\n  • latent_upscale_models/ : minimax_h3_latent_upscaler_3d_conv_v1_bf16.safetensors (Dual/SelfLift HD)\n    ↳ https://huggingface.co/LBH-123-AI/Minimax_h3_latent_Upscaler/resolve/main/minimax_h3_latent_upscaler_3d_conv_v1/minimax_h3_latent_upscaler_3d_conv_v1_bf16.safetensors\n    ↳ Ou H3 officiel : https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/latent_upscale_models/minimax_h3_latent_upscaler_3d_v1_bf16.safetensors\n  • loras/ (Turbo 8-step) : minimax_h3_ref2v_turbo_8step_v1.0_768p_comfyui_bf16.safetensors\n    ↳ https://huggingface.co/lightx2v/Minimax-h3-Turbo/resolve/main/minimax_h3_ref2v_turbo_8step_v1.0_768p_comfyui_bf16.safetensors\n\n3️⃣ UTILISATION EN 3 ÉTAPES\n  1. Créez vos persos/décors dans « 📖 Bible » (@Heros) & écrivez vos prompts sur Task 0 (<= 15s/plan).\n  2. Plan 1 = « Plan coupé (Cut) ». Plan 2+ = « H3 Director (39f) » ou « Contexte (22f) » (zéro délavage même au-delà de 60s+ !).\n  3. Réglez les steps (8–10) sur le Scheduler vert -> Queue, « ▶ Plan #N » (cumulable en file !) ou « 📋 1→N » (met tous les plans en file 1 par 1 : chaque plan fini s'intègre en direct dans Video Combine & Save Final Film, avec sauvegarde disque anti-crash !).\n\n🎨 LoRAs COMMUNAUTAIRES OPTIONNELS (models/loras/)\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\nCtrl+B sur un nœud LoRA pour l'activer (ou remplacez-les par ceux de votre choix) :\n  • LoRA 1 : H3-Licon-VBVR-I2V-V2 (0.75)\n    ↳ https://huggingface.co/LiconStudio/Minimax-H3-VBVR/tree/main\n  • LoRA 2 : H3_speed_slider_1.1 (0.50)\n    ↳ https://huggingface.co/RunningHubAI/rh-h3-speed-slider-1.1-lora/tree/main\n  • LoRA 3 : H3_COMBAT_V3 (0.75) — ou tout autre LoRA d'action / style H3 au choix\n\n💎 Échantillonnage H3 100 % natif + continuité H3 Director sans dérive ni délavage.",
+      "zh": "🎬 H3 多轨导演工作台 • H3 DIRECTOR (EN | FR | 中文 | ES)\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n🌐 点击时间线顶部 [🌐 EN | FR | 中文 | ES] 即可实时切换四国语言！\n📄 完整图文手册：请用浏览器打开 Guide_MultiTrack_ContinuumEZ_4Langs.html\n\n1️⃣ 必需的自定义节点 (ComfyUI/custom_nodes/)\n  ⚡ 一键自动安装：双击运行 Install_Dependencies.bat（或 install_dependencies.py），\n     选择您的 ComfyUI/custom_nodes 文件夹即可自动安装全部依赖！\n  • ComfyUI-H3-MultiTrack-ContinuumEZ（随包附带文件夹 — 直接复制到 custom_nodes/）\n    ↳ 已内置 H3 Director 零褪色连续性引擎（39帧 Drift-Control AV + 22帧锚点）与 Sol-Attn H3\n  • ComfyUI-KJNodes     : https://github.com/kijai/ComfyUI-KJNodes\n  • ComfyUI-H3-CrispVAE : https://github.com/dheeai/ComfyUI-H3-CrispVAE\n  💡 提示：也可在 ComfyUI Manager 点击 Install Missing Custom Nodes 后重启 ComfyUI。\n\n2️⃣ 推荐基础模型与下载链接 (ComfyUI/models/)\n  ℹ️ 以下模型仅作为开箱即用基准，您可自由替换为任意喜欢的 MiniMax H3 底模、量化精度或 LoRA！\n  • diffusion_models/ : Minimax-h3_Singularity_ref2va_v3_pruned_int8.safetensors\n    ↳ https://huggingface.co/DataifyResearch/Minimax-h3_Singularity_V3/tree/main\n    ↳ 官方 H3 底模 : https://huggingface.co/Comfy-Org/MiniMax-H3/tree/main/diffusion_models\n  • text_encoders/    : qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors (或 int8_convrot / bf16)\n    ↳ https://huggingface.co/Comfy-Org/MiniMax-H3/tree/main/text_encoders\n  • vae/              : minimax_h3_crispvae_enc_int8_convrot (或 enc_bf16) + minimax_h3_audio_vae_fp32\n    ↳ CrispVAE : https://huggingface.co/indhic-ai/MiniMax-H3-CrispVAE/tree/main\n    ↳ AudioVAE : https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/vae/minimax_h3_audio_vae_fp32.safetensors\n  • vae_approx/       : taeh3.safetensors (实时预览)\n    ↳ https://huggingface.co/Kijai/MiniMax-H3-TAE/resolve/main/vae_approx/taeh3.safetensors\n  • latent_upscale_models/ : minimax_h3_latent_upscaler_3d_conv_v1_bf16.safetensors (Dual/SelfLift 高清放大)\n    ↳ https://huggingface.co/LBH-123-AI/Minimax_h3_latent_Upscaler/resolve/main/minimax_h3_latent_upscaler_3d_conv_v1/minimax_h3_latent_upscaler_3d_conv_v1_bf16.safetensors\n    ↳ 或官方放大模型 : https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/latent_upscale_models/minimax_h3_latent_upscaler_3d_v1_bf16.safetensors\n  • loras/ (8步 Turbo) : minimax_h3_ref2v_turbo_8step_v1.0_768p_comfyui_bf16.safetensors\n    ↳ https://huggingface.co/lightx2v/Minimax-h3-Turbo/resolve/main/minimax_h3_ref2v_turbo_8step_v1.0_768p_comfyui_bf16.safetensors\n\n3️⃣ 三步快速上手\n  1. 在「📖 设定集」登记角色/场景 (@主角)，并在 Task 0 编写各分镜提示词（单镜 <= 15秒）。\n  2. 镜头 1 选「独立分镜 (Cut)」，镜头 2+ 选「H3 Director (39帧)」或「上下文衔接 (22帧)」（60秒以上长片依然零褪色！）。\n  3. 在绿色 Scheduler 节点设置步数 (8–10 步) -> 运行队列、连点多个「▶ 镜头 #N」排队，或点「📋 1→N」逐镜排队（每完成一镜实时并入 Video Combine 与 Save Final Film，崩溃重启也不丢片！）。\n\n🎨 可选社区 LoRA 插槽 (models/loras/)\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n选中 LoRA 节点按 Ctrl+B 即可启用（也可自由替换为你常用的任意 H3 LoRA）：\n  • LoRA 1 : H3-Licon-VBVR-I2V-V2 (0.75)\n    ↳ https://huggingface.co/LiconStudio/Minimax-H3-VBVR/tree/main\n  • LoRA 2 : H3_speed_slider_1.1 (0.50)\n    ↳ https://huggingface.co/RunningHubAI/rh-h3-speed-slider-1.1-lora/tree/main\n  • LoRA 3 : H3_COMBAT_V3 (0.75) — 或任意你喜欢的动作/风格 H3 LoRA\n\n💎 采用 100% 原生无损 H3 采样 + H3 Director 零色偏长镜头连续性引擎。",
+      "es": "🎬 H3 MULTITRACK STUDIO • H3 DIRECTOR (EN | FR | 中文 | ES)\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n🌐 ¡Cambia el idioma en vivo con [🌐 EN | FR | 中文 | ES] en la barra MultiTrack!\n📄 Manual visual completo: abre Guide_MultiTrack_ContinuumEZ_4Langs.html\n\n1️⃣ CUSTOM NODES NECESARIOS (ComfyUI/custom_nodes/)\n  ⚡ Instalación automática en 1 clic: ejecuta Install_Dependencies.bat (o install_dependencies.py),\n     selecciona tu carpeta ComfyUI/custom_nodes ¡y todo se instalará automáticamente!\n  • ComfyUI-H3-MultiTrack-ContinuumEZ (carpeta incluida — copiar en custom_nodes/)\n    ↳ Incluye motor H3 Director (39f Drift-Control AV sin lavado de color + Ancla 22f) y Sol-Attn H3\n  • ComfyUI-KJNodes     : https://github.com/kijai/ComfyUI-KJNodes\n  • ComfyUI-H3-CrispVAE : https://github.com/dheeai/ComfyUI-H3-CrispVAE\n  💡 Consejo: ComfyUI Manager -> 'Install Missing Custom Nodes' y reinicia ComfyUI.\n\n2️⃣ MODELOS BASE Y ENLACES DE DESCARGA (ComfyUI/models/)\n  ℹ️ Estos modelos sirven como base recomendada: ¡cada persona puede usar libremente\n     el modelo MiniMax H3, precisión (INT8 / FP8 / NVFP4 / BF16) o LoRAs que prefiera!\n  • diffusion_models/ : Minimax-h3_Singularity_ref2va_v3_pruned_int8.safetensors\n    ↳ https://huggingface.co/DataifyResearch/Minimax-h3_Singularity_V3/tree/main\n    ↳ O H3 oficial (BF16/FP8/INT8): https://huggingface.co/Comfy-Org/MiniMax-H3/tree/main/diffusion_models\n  • text_encoders/    : qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors (o int8_convrot / bf16)\n    ↳ https://huggingface.co/Comfy-Org/MiniMax-H3/tree/main/text_encoders\n  • vae/              : minimax_h3_crispvae_enc_int8_convrot (o enc_bf16) + minimax_h3_audio_vae_fp32\n    ↳ CrispVAE : https://huggingface.co/indhic-ai/MiniMax-H3-CrispVAE/tree/main\n    ↳ AudioVAE : https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/vae/minimax_h3_audio_vae_fp32.safetensors\n  • vae_approx/       : taeh3.safetensors (vista previa en vivo)\n    ↳ https://huggingface.co/Kijai/MiniMax-H3-TAE/resolve/main/vae_approx/taeh3.safetensors\n  • latent_upscale_models/ : minimax_h3_latent_upscaler_3d_conv_v1_bf16.safetensors (Dual/SelfLift HD)\n    ↳ https://huggingface.co/LBH-123-AI/Minimax_h3_latent_Upscaler/resolve/main/minimax_h3_latent_upscaler_3d_conv_v1/minimax_h3_latent_upscaler_3d_conv_v1_bf16.safetensors\n    ↳ O H3 oficial : https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/latent_upscale_models/minimax_h3_latent_upscaler_3d_v1_bf16.safetensors\n  • loras/ (Turbo 8-step) : minimax_h3_ref2v_turbo_8step_v1.0_768p_comfyui_bf16.safetensors\n    ↳ https://huggingface.co/lightx2v/Minimax-h3-Turbo/resolve/main/minimax_h3_ref2v_turbo_8step_v1.0_768p_comfyui_bf16.safetensors\n\n3️⃣ USO EN 3 PASOS\n  1. Añade personajes/escenarios en «📖 Biblia» (@Heroe) y escribe prompts en Task 0 (<= 15s/plano).\n  2. Plano 1 = «Plano (Corte)». Plano 2+ = «H3 Director (39f)» o «Contexto (22f)» (sin pérdida de color incluso tras 60s+).\n  3. Ajusta los pasos (8–10) en el nodo verde Scheduler -> Queue, pulsa varios «▶ Plano #N» en cola o «📋 1→N» (encola todos 1 por 1: cada plano terminado aparece en vivo en Video Combine y Save Final Film con persistencia anti-cuelgues).\n\n🎨 LoRAs COMUNITARIOS OPCIONALES (models/loras/)\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\nPulsa Ctrl+B en un nodo LoRA para activarlo (o cámbialo por el LoRA que quieras):\n  • LoRA 1 : H3-Licon-VBVR-I2V-V2 (0.75)\n    ↳ https://huggingface.co/LiconStudio/Minimax-H3-VBVR/tree/main\n  • LoRA 2 : H3_speed_slider_1.1 (0.50)\n    ↳ https://huggingface.co/RunningHubAI/rh-h3-speed-slider-1.1-lora/tree/main\n  • LoRA 3 : H3_COMBAT_V3 (0.75) — o cualquier otro LoRA H3 de acción / estilo\n\n💎 Muestreo H3 100% nativo + continuidad H3 Director sin degradación de color."
+    }
+  },
+  "version": 0.4
+}
